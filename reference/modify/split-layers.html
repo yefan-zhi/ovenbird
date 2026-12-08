@@ -4036,21 +4036,21 @@
 
 <div class="ref-description"><p>Split the Toolpath (TP) at the Index (i) into the bottom layers, Toolpath A (A), and the top layers, Toolpath B (B). The curves stay in place. The base plane of B is the layer plane of the layer just below it.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to split</p></div></div>
 <div class="ref-row"><div class="ref-name">Index <span class="ref-nick">(i)</span></div><div class="ref-type">Integer</div><div class="ref-text"><p>Index of the first layer of B. Negative values count from the top. Should be in (-n, n] where n is the number of layers. A is empty when i is 0, and B is empty when i is n</p><p class="ref-default">Default: <code>1</code></p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath A <span class="ref-nick">(A)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Bottom layers (layers &lt; i)</p></div></div>
 <div class="ref-row"><div class="ref-name">Toolpath B <span class="ref-nick">(B)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Top layers (layers &gt;= i)</p></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>3. Toolpath Operations → (6) Layer and Depth Management</code></li>

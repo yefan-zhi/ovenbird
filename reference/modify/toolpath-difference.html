@@ -4036,20 +4036,20 @@
 
 <div class="ref-description"><p>Subtract Toolpath B (B) from Toolpath A (A) layer by layer into one Toolpath (TP), keeping the layer planes of A. Layers of A beyond the layer count of B stay unchanged.</p><ul><li>Match Base: each layer of B is placed relative to the matching layer of A as it was relative to its own layer, as if B&#x27;s base plane were moved onto A&#x27;s.</li><li>Absolute: the curves of B keep their locations, projected onto the layer planes of A. Only the offset between the layer origins is applied, so the layer planes of A and B should have the same orientation.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath A <span class="ref-nick">(A)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to subtract from, whose layers are used. Curves should be closed, with no bed adhesion</p></div></div>
 <div class="ref-row"><div class="ref-name">Toolpath B <span class="ref-nick">(B)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to subtract from A, layer by layer. Curves should be closed, with no bed adhesion. Layers beyond the layer count of A are ignored</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath with the difference of the curves</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Filter options</div><div class="ref-text">Accept the result of a layer depending on how its number of curves compares with that of A; otherwise the layer keeps the curves of A.</div></div>
@@ -4059,7 +4059,7 @@
 <div class="ref-row"><div class="ref-name">Resolution (when NURBS) × tolerance</div><div class="ref-text">If a layer contains NURBS, Clipper 2 results are simplified by this factor * model tolerance. Layers with only polylines are not simplified.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>3. Toolpath Operations → (4) Toolpath Booleans</code></li>

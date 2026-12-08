@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Compute and preview the overfill and curvature of the Toolpath (TP), evaluated at the vertices of the curves converted to polylines. Overfill measures segments that overlap: where two non-adjacent segments of a layer are closer than the Width (W), the overfill is W minus their distance. Curvature measures sharp corners: the change of direction per length. Each value is normalized by its interval to 0 to 1 and the larger one is previewed (the lower the better), as a colored wireframe, or meshes when the Display Width (DW) is provided. Please read &quot;Surface-Toolpath Twins of Shell Components in 3D Concrete Printing for Optimized Buildability and Surface Quality&quot; for more details.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to analyze</p></div></div>
@@ -4047,7 +4047,7 @@
 <div class="ref-row"><div class="ref-name">Sides <span class="ref-nick">(S)</span></div><div class="ref-type">Integer</div><div class="ref-text"><p>Number of side points on each side of the mesh section, &gt;= 0. Used with DW only</p><p class="ref-default">Default: <code>3</code></p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span></div><div class="ref-type">Mesh <span class="ref-access">tree</span></div><div class="ref-text"><p>Preview meshes colored by the combined value, one branch per layer. Output with DW only</p></div></div>
@@ -4057,7 +4057,7 @@
 <div class="ref-row"><div class="ref-name">Combined <span class="ref-nick">(C)</span><span class="ref-tag">Variable</span></div><div class="ref-type">Number <span class="ref-access">tree</span></div><div class="ref-text"><p>Combined normalized value of the sample points. The lower the better</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Output Overfill Values (Slow)</div><div class="ref-text">Add the Sample Points (P), Overfill (O), Curvature (κ) and Combined (C) outputs.</div></div>
@@ -4065,7 +4065,7 @@
 <div class="ref-row"><div class="ref-name">Color gradient, legend and interpolation options</div><div class="ref-text"></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>5. Layer-Level Optimizations → (2) Overfill Optimization</code></li>

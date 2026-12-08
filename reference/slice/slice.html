@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Slice the Geometry (G) into a layered Toolpath (TP). Layers are stacked from the Base Plane (B) towards the Top Plane (T). The number of layers is ceil(height / t), so the actual layer thickness is equal to or slightly smaller than the Thickness (t). Each layer is sliced at its mid-height (slicing plane), and the section curves are moved half a layer up to the nozzle plane.</p><ul><li>Parallel slicing: used when T is not provided or T is parallel to B. All layers are parallel to B. Without T, the top of the geometries&#x27; bounding box (measured in B&#x27;s coordinates) is used as the top.</li><li>Non-parallel slicing: used when T is rotated relative to B. Layers are interpolated between B and T:<ul><li>Rotary slicing (default): layers fan around the rotation axis between B and T. t is measured along the spine through B&#x27;s origin (the average radius of the geometries when &quot;Auto origin of the base&quot; is on). Please read the Supplementary Material of &quot;Automated Toolpath Design of 3D Concrete Printing Structural Components&quot; for more details.</li><li>Move + rotary slicing: each layer is rotated around B&#x27;s origin and moved along B&#x27;s normal, so the height is the distance from B&#x27;s origin to T along B&#x27;s normal.</li></ul></li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Geometry <span class="ref-nick">(G)</span></div><div class="ref-type">Geometry <span class="ref-access">list</span></div><div class="ref-text"><p>Meshes and/or breps to slice. Box, extrusion, surface and SubD are converted to breps; other types are ignored. Meshes slice much faster than breps, so convert SubDs to meshes first for large models. Preferably, the geometries should not self-intersect or intersect each other</p></div></div>
@@ -4045,13 +4045,13 @@
 <div class="ref-row"><div class="ref-name">Top Plane <span class="ref-nick">(T)</span></div><div class="ref-type">Plane</div><div class="ref-text"><p>Top plane. If not provided or parallel to B, parallel slicing is used; if rotated relative to B, non-parallel slicing is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Layered toolpath, one layer per slice</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Use bounding bed</div><div class="ref-text">The bed is the bottom of the geometries instead of B&#x27;s Z = 0.</div></div>
@@ -4063,7 +4063,7 @@
 <div class="ref-row"><div class="ref-name">Parallel Computing</div><div class="ref-text">Slice the layers and solve their curve groups in parallel. Each thread uses its own copy of the geometries, so memory use grows with the number of threads.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>1. Introduction → (2) Minimal Working Example</code></li>

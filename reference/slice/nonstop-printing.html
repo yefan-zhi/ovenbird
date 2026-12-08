@@ -4036,20 +4036,20 @@
 
 <div class="ref-description"><p>Connect all curves of the Continuous Toolpath (CTP) into one nonstop curve, for machines that cannot stop and start. The connecting travel lines run around the main body, along the convex hull of all curves offset by the Clearance (C), and climb between layers when needed. To avoid collisions, align the seams to the boundary first.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Continuous Toolpath <span class="ref-nick">(CTP)</span></div><div class="ref-type"><a href="../parameter/continuous-toolpath.html">Continuous Toolpath</a></div><div class="ref-text"><p>Continuous Toolpath to connect</p></div></div>
 <div class="ref-row"><div class="ref-name">Clearance <span class="ref-nick">(C)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Clearance between the travel lines and the main body. If not provided, 10 * average thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Continuous Toolpath <span class="ref-nick">(CTP)</span></div><div class="ref-type"><a href="../parameter/continuous-toolpath.html">Continuous Toolpath</a></div><div class="ref-text"><p>Globally continuous Toolpath with the travel lines</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Use Start Line</div><div class="ref-text">Start at the boundary point closest to the chosen direction and travel to the first curve.</div></div>
@@ -4060,7 +4060,7 @@
 <div class="ref-row"><div class="ref-name">Connection smoothing (with its strength, times, radius, points)</div><div class="ref-text">Smooth the sharp corners where the straight connections meet the curves, moving only the given number of points on each side of a corner. Strength and times work as in Smooth Toolpath; radius is a multiple of the average thickness. Only polylines are smoothed.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>1. Introduction → (4) Minimal Working Example, Nonstop</code></li>

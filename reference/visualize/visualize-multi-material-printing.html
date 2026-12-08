@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Create visualization meshes of the Multi-Material Toolpath (MMTP), including its wipe units, colored by material in the printing order. The material changes are delayed by the Delay (L1) and blended over the Transition (L2), as the material arrives at the nozzle. The meshes are extruded with the Width (W) and the layer thickness, with the same section and fillet points as Visualize Printing. Please read &quot;As-Continuous-As-Possible Multi-Material Extrusion with Gradient Composition and Transition&quot; and &quot;Prototyping High-Fidelity Multifunctional Objects Using Single-Nozzle Multi-Filament Additive Manufacturing System with Active Mixing&quot; for more details.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Multi-Material Toolpath to visualize. If it is not reordered, the default order is used</p></div></div>
@@ -4047,21 +4047,21 @@
 <div class="ref-row"><div class="ref-name">Fillet Distance <span class="ref-nick">(D)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Distance from each corner to its fillet points, &gt;= 0. 0 for no fillet points; not used with Segment width. If not provided, 0.5 * W is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span><span class="ref-tag">Variable</span></div><div class="ref-type">Mesh <span class="ref-access">tree</span></div><div class="ref-text"><p>Visualization meshes. With By order: one branch per curve in the printing order, including the wipe units. Otherwise: the main body, one branch per curve of each layer</p></div></div>
 <div class="ref-row"><div class="ref-name">Wipe Mesh <span class="ref-nick">(WM)</span><span class="ref-tag">Variable</span></div><div class="ref-type">Mesh <span class="ref-access">tree</span></div><div class="ref-text"><p>Visualization meshes of the wipe units, one branch per curve of each layer</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Segment width</div><div class="ref-text">Scale the section at each corner so that every segment is W wide. Fillet points are not used.</div></div>
 <div class="ref-row"><div class="ref-name">By order</div><div class="ref-text">Output the meshes in the printing order in one Mesh (M) output. When off, the main body (M) and the wipe units (WM) are output separately, by layer.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>9. Multi-Material Printing → (1) Minimal Working Example</code></li>

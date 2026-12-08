@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Compute the global overhang of the Toolpath (TP) and preview the curves colored by it, or meshes when the Width (W) is provided; each curve has one color. The global overhang of a curve is how far the centroid of all curves stacked above it (in the same one-extrusion region) falls outside its convex hull. The centroid is projected onto the curve&#x27;s layer along the -Z axis of the Toolpath&#x27;s base plane, i.e. the direction of gravity when the base plane is the print bed. A good Toolpath should have a Max Global Overhang (O) of zero. Please read &quot;Automated Toolpath Design of 3D Concrete Printing Structural Components&quot; for more details.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to analyze. No layer should be empty</p></div></div>
@@ -4045,20 +4045,20 @@
 <div class="ref-row"><div class="ref-name">Sides <span class="ref-nick">(S)</span></div><div class="ref-type">Integer</div><div class="ref-text"><p>Number of side points on each side of the mesh section, &gt;= 0. Used with W only</p><p class="ref-default">Default: <code>3</code></p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Max Global Overhang <span class="ref-nick">(O)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Max global overhang of all curves</p></div></div>
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span></div><div class="ref-type">Mesh <span class="ref-access">tree</span></div><div class="ref-text"><p>Preview meshes colored by global overhang, one color per curve and one branch per layer. Output with W only</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Color gradient, legend and interpolation options</div><div class="ref-text"></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>6. Printability Analysis and Optimization → (4) Global Overhang Analysis</code></li>

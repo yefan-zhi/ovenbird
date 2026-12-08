@@ -4036,21 +4036,21 @@
 
 <div class="ref-description"><p>Clean the Toolpath (TP), e.g. for components that need closed curves and no empty layers, such as Continuous Printing. Short curves are culled first, then open curves are closed or culled, then empty layers are trimmed; each step is set in the right-click menu.</p><p>Message:</p><ul><li>Trimmed a(n)b: a layers trimmed at the bottom, n layers kept, b layers trimmed at the top.</li><li>Null: all layers are trimmed.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to clean</p></div></div>
 <div class="ref-row"><div class="ref-name">Minimum Length <span class="ref-nick">(L)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Minimum curve length, used by Cull short curves. If not provided, 5 * average thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Cleaned Toolpath. Null if all layers are trimmed</p></div></div>
 <div class="ref-row"><div class="ref-name">Curves <span class="ref-nick">(C)</span></div><div class="ref-type">Curve <span class="ref-access">tree</span></div><div class="ref-text"><p>Culled curves and open curves before closing (hidden). One branch {0;i} per layer i of the input Toolpath, even if empty layers are trimmed</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Cull short curves</div><div class="ref-text">Remove curves shorter than Minimum Length (L).</div></div>
@@ -4058,7 +4058,7 @@
 <div class="ref-row"><div class="ref-name">Trim empty layers</div><div class="ref-text">Remove the empty layers at the bottom and top; the base plane moves up to the nozzle plane of the highest trimmed bottom layer. Empty layers in the middle are kept, with a warning.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>1. Introduction → (5) Comprehensive Example, Continuous</code></li>

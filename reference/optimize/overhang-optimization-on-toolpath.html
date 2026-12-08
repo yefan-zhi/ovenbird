@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Trim the Toolpath (TP) so that its overhang is strictly under Overhang Angle (A), keeping the curves closed. From the second layer up, each layer is trimmed by the already trimmed previous layer offset by tan(A) × layer thickness, so the first layer is unchanged. Please read &quot;Toolpath Overhang Optimization for the Large-Format 3D Printing of Bespoke Shapes&quot; for more details.</p><ul><li>Solid Printing: the curves bound regions. Each layer keeps only its part inside the offset region of the previous layer.</li><li>Shell Printing: the curves are walls. Each layer keeps only its part within tan(A) × layer thickness of the previous layer&#x27;s walls, on either side; the cut ends are joined along the offset curves so the curves stay closed. A curve with no support is replaced by the offset curve of the previous layer (US in the remarks), and invalid curves are removed in a final cleaning (CL).</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to trim, without bed adhesion. Its curves should be closed and intersection-free, with consistent orientation aligned across layers. Polyline Toolpath before and after this component is suggested to control the resolution and fix invalid results</p></div></div>
@@ -4045,13 +4045,13 @@
 <div class="ref-row"><div class="ref-name">Width <span class="ref-nick">(W)</span><span class="ref-tag">Variable</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Extrusion width, &gt; 0. Shown with Seal body or Seal top in shell printing; Seal top stops when the top is narrower than W. If not provided, 3 * average layer thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Trimmed Toolpath, with extra layers on top when Seal top adds them</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Solid printing</div><div class="ref-text"></div></div>
@@ -4060,7 +4060,7 @@
 <div class="ref-row"><div class="ref-name">Calculate change (slower)</div><div class="ref-text">The message shows the change of the total length (L) and the total region area (A), and in shell printing the length IoU (LIoU, kept length / all kept, added and removed length).</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>6. Printability Analysis and Optimization → (3) Local Overhang Optimization on Toolpath</code></li>

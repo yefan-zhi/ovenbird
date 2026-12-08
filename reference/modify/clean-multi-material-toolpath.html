@@ -4036,21 +4036,21 @@
 
 <div class="ref-description"><p>Clean the Multi-Material Toolpath (MMTP), including its wipe units. Short curves are culled first, then open curves are closed or culled, then empty layers are trimmed, and finally the embedded Toolpath is removed; each step is set in the right-click menu.</p><p>Message:</p><ul><li>Trimmed Main a(n)b / Wipe a(n)b: in the main body or the wipe units, a layers trimmed at the bottom, n layers kept, b layers trimmed at the top.</li><li>Null: all layers of the main body are trimmed.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Multi-Material Toolpath to clean</p></div></div>
 <div class="ref-row"><div class="ref-name">Minimum Length <span class="ref-nick">(L)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Minimum curve length, used by Cull short curves. If not provided, 5 * average thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Cleaned Multi-Material Toolpath. Null if all layers are trimmed</p></div></div>
 <div class="ref-row"><div class="ref-name">Curves <span class="ref-nick">(C)</span></div><div class="ref-type">Curve <span class="ref-access">tree</span></div><div class="ref-text"><p>Culled curves and open curves before closing (hidden). One branch per layer i of the input: {0;i} for the main body, {1;i} for the wipe units, even if empty layers are trimmed</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Cull short curves</div><div class="ref-text">Remove curves shorter than Minimum Length (L).</div></div>

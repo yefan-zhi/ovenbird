@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Create a visualization Mesh (M) of each curve of the Toolpath (TP), as extruded with the Width (W) and the layer thickness. The section is a rectangle when Sides (S) is 0, otherwise rounded at both ends. By default the section at each corner is W wide, so the segments next to sharp corners look narrower; fillet points added at the Fillet Distance (D) on both sides of each corner keep the rest of each segment at the full width. Please read the Supplementary Material of &quot;Automated Toolpath Design of 3D Concrete Printing Structural Components&quot; for more details.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to visualize</p></div></div>
@@ -4045,13 +4045,13 @@
 <div class="ref-row"><div class="ref-name">Fillet Distance <span class="ref-nick">(D)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Distance from each corner to its fillet points, &gt;= 0. 0 for no fillet points; not used with Segment width. If not provided, 0.5 * W is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span></div><div class="ref-type">Mesh <span class="ref-access">tree</span></div><div class="ref-text"><p>Visualization meshes, one branch per layer</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Segment width</div><div class="ref-text">Scale the section at each corner so that every segment is W wide. Fillet points are not used.</div></div>
@@ -4059,7 +4059,7 @@
 <div class="ref-row"><div class="ref-name">Solid printing</div><div class="ref-text">One mesh per region of each layer (an outer wall with its inner walls), as if it were filled. All curves should be closed, with no bed adhesion.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>1. Introduction → (2) Minimal Working Example</code></li>

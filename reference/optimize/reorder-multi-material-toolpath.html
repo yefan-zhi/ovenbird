@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Set the printing order of the Multi-Material Toolpath (MMTP) to reduce material changes, adding wipe units where a transition cannot be completed on the curves. Unless Lock Seams (S) is on, the seam of each closed curve is first moved to the middle of one of its segments: preferably at least Transition (L2) long, near the seams of the previous layer, of the material that is most common, and the longest. Then, layer by layer with bed adhesion first, the next curve is the closest one, preferring a curve that continues the current material. A wipe unit is added before a curve if the material changes. Please read &quot;As-Continuous-As-Possible Multi-Material Extrusion with Gradient Composition and Transition&quot; and &quot;Prototyping High-Fidelity Multifunctional Objects Using Single-Nozzle Multi-Filament Additive Manufacturing System with Active Mixing&quot; for more details.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Multi-Material Toolpath to reorder, without wipe units</p></div></div>
@@ -4047,13 +4047,13 @@
 <div class="ref-row"><div class="ref-name">Wipe Clearance <span class="ref-nick">(WC)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Clearance between adjacent wipe units, &gt; 0. If not provided, 10 * average thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Reordered Multi-Material Toolpath, with the wipe units if added</p></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>9. Multi-Material Printing → (6) Reorder</code></li>

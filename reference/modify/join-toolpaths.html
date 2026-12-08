@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Join Toolpath A (A) and Toolpath B (B) side by side into one Toolpath (TP): the curves of each layer of B are added to the same layer of A, keeping the layer planes of A. Intersections between the curves are not checked; use Toolpath Union to merge overlapping curves.</p><ul><li>Match Base: each layer of B is placed relative to the matching layer of A as it was relative to its own layer, as if B&#x27;s base plane were moved onto A&#x27;s.</li><li>Absolute: the curves of B keep their locations, projected onto the layer planes of A. Only the offset between the layer origins is applied, so the layer planes of A and B should have the same orientation.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath A <span class="ref-nick">(A)</span><span class="ref-tag">Variable</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath whose layers are used</p></div></div>
@@ -4044,20 +4044,20 @@
 <div class="ref-row"><div class="ref-name">Toolpaths <span class="ref-nick">(TPs)</span><span class="ref-tag">Variable</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a> <span class="ref-access">list</span></div><div class="ref-text"><p>Toolpaths to join. The layers of the first one are used. If the other Toolpaths have layers beyond the layer count of the first one, they are dropped. Null items are ignored</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Joined Toolpath with the layers of the first Toolpath</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Use list</div><div class="ref-text">Replace A and B with one list input, Toolpaths (TPs), all joined onto the first one.</div></div>
 <div class="ref-row"><div class="ref-name">Absolute locations</div><div class="ref-text"></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>3. Toolpath Operations → (6) Layer and Depth Management</code></li>

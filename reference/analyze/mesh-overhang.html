@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Color the Mesh (M) by the overhang of its surface, with the same measure as Local Overhang: the horizontal displacement per unit height, i.e. the tangent of the surface&#x27;s angle from the Printing Direction (Z). The Overhang Distribution (OD) is output for further analysis. Please read &quot;Automated Toolpath Design of 3D Concrete Printing Structural Components&quot; and &quot;Local Optimization of Self-Supporting Shell Structures in 3D Printing: A Skeleton Method&quot; for more details.</p><ul><li>By Vertex (default): from the vertex normals; colors are interpolated across the faces.</li><li>By Face: from the face normals; each face has one color and the output mesh has unwelded faces.</li><li>Shell Printing (default): the mesh is a thin wall, so both downward- and upward-facing slopes are overhangs.</li><li>Solid Printing: the mesh is filled, so only downward-facing slopes are overhangs; upward-facing ones have zero overhang.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span></div><div class="ref-type">Mesh</div><div class="ref-text"><p>Mesh to analyze</p></div></div>
@@ -4044,14 +4044,14 @@
 <div class="ref-row"><div class="ref-name">Printing Direction <span class="ref-nick">(Z)</span></div><div class="ref-type">Vector</div><div class="ref-text"><p>Direction in which the layers are stacked, i.e. up when printing</p><p class="ref-default">Default: <code>0,0,1</code></p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Mesh <span class="ref-nick">(M)</span></div><div class="ref-type">Mesh</div><div class="ref-text"><p>Mesh colored by overhang</p></div></div>
 <div class="ref-row"><div class="ref-name">Overhang Distribution <span class="ref-nick">(OD)</span></div><div class="ref-type"><a href="../parameter/overhang-distribution.html">Overhang Distribution</a></div><div class="ref-text"><p>Overhang Distribution of the vertices or faces (hidden)</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Overhang by face</div><div class="ref-text"></div></div>
@@ -4059,7 +4059,7 @@
 <div class="ref-row"><div class="ref-name">Color gradient, legend and interpolation options</div><div class="ref-text"></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>6. Printability Analysis and Optimization → (1) Local Overhang Analysis</code></li>

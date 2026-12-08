@@ -4036,19 +4036,19 @@
 
 <div class="ref-description"><p>Reorder the curves in each layer of the Toolpath (TP) to minimize the travel between them. Each layer starts from the end of the previous layer (the first layer from the world origin), and bed adhesion curves stay before the others. Closed curves keep their seams; open curves may be reversed. A layer with more points (2 * open curves + closed curves) than the chosen solver allows uses the next faster solver, with a warning. Uses Google OR-Tools.</p><ul><li>Farthest Insertion: greedy, fastest, might not be optimal.</li><li>Routing Solver: heuristic, might not be optimal.</li><li>CP-SAT Solver: integer programming, guarantees the optimal order.</li><li>CBC Solver, SCIP Solver: mixed integer programming, guarantees the optimal order, slowest.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to reorder</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath with the reordered curves</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Farthest insertion, Routing solver, CP-SAT solver, CBC solver, SCIP solver</div><div class="ref-text"></div></div>
@@ -4057,7 +4057,7 @@
 <div class="ref-row"><div class="ref-name">Point limit and rounding resolution options of the solvers</div><div class="ref-text"></div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>5. Layer-Level Optimizations → (5) Reorder Toolpath</code></li>

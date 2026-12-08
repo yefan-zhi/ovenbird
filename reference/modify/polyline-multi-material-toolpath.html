@@ -4036,20 +4036,20 @@
 
 <div class="ref-description"><p>Convert the curves of the Multi-Material Toolpath (MMTP) into polylines at the Resolution (R). Each material segment is converted separately, in the main body, the wipe units and the embedded Toolpath.</p><ul><li>Approximate: fit the curve such that each segment is about R. Recommended for future processing.</li><li>Divide: divide the curve into equal segments of about R. More uniform result but looser when R is big.</li><li>Simplify: fit the curve with as few points as possible; segments can be up to 20 * R and nearly straight points are removed. Recommended for visualization and production.</li><li>Keep: keep the original curves and only count their points.</li></ul></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Multi-Material Toolpath to convert</p></div></div>
 <div class="ref-row"><div class="ref-name">Resolution <span class="ref-nick">(R)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Target segment length of the polylines. All curves should be longer than 3 * R. If not provided, 0.2 * average thickness is used</p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Multi-Material Toolpath <span class="ref-nick">(MMTP)</span></div><div class="ref-type"><a href="../parameter/multi-material-toolpath.html">Multi-Material Toolpath</a></div><div class="ref-text"><p>Multi-Material Toolpath with polyline curves (unchanged with Keep original curves)</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Approximate, Divide, Simplify, Keep original curves</div><div class="ref-text"></div></div>

@@ -4036,7 +4036,7 @@
 
 <div class="ref-description"><p>Add infill loops to each layer of the Toolpath (TP) by offsetting all its curves inward again and again by Distance (D), using Clipper2. Each layer stops when no loop is left, or after Max Loop Count (C) loops. Loops shorter than 2 * D are dropped, and too narrow loops or parts of loops are removed according to Max Underfill (ε). The original curves are kept.</p></div>
 
-<h2 id="input" class="ref-title">Input</h2>
+<h2 id="input" class="ref-title">Input<a class="headerlink" href="#input" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath to fill. All curves should be closed</p></div></div>
@@ -4045,14 +4045,14 @@
 <div class="ref-row"><div class="ref-name">Max Underfill <span class="ref-nick">(ε)</span></div><div class="ref-type">Number</div><div class="ref-text"><p>Maximum underfill as a multiple of D, in [0, 2). The underfill is the width left inside the last loop minus D. A loop, or a part of it, is removed if the underfill without it stays within ε * D. This cannot always be met: no loop is added when there is no room for one at Distance (D), so values below 1 act like 1, and Max Loop Count (C) can stop earlier</p><p class="ref-default">Default: <code>1</code></p></div></div>
 </div>
 
-<h2 id="output" class="ref-title">Output</h2>
+<h2 id="output" class="ref-title">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card">
 <div class="ref-row"><div class="ref-name">Toolpath <span class="ref-nick">(TP)</span></div><div class="ref-type"><a href="../parameter/toolpath.html">Toolpath</a></div><div class="ref-text"><p>Toolpath with the infill loops added</p></div></div>
 <div class="ref-row"><div class="ref-name">Recorded Loop Count <span class="ref-nick">(C)</span></div><div class="ref-type">Integer</div><div class="ref-text"><p>Number of infill loops generated, the maximum over all layers. 0 if no infill is added</p></div></div>
 </div>
 
-<h2 id="right-click-menu" class="ref-title">Right-click menu</h2>
+<h2 id="right-click-menu" class="ref-title">Right-click menu<a class="headerlink" href="#right-click-menu" title="Permanent link">&para;</a></h2>
 
 <div class="ref-card ref-menu">
 <div class="ref-row"><div class="ref-name">Smooth result</div><div class="ref-text">Smooth the whole result, including the original curves, to remove the small self-overlapping segments that Clipper2 may produce.</div></div>
@@ -4061,7 +4061,7 @@
 <div class="ref-row"><div class="ref-name">Connection smoothing (with its strength, times, radius, points)</div><div class="ref-text">Smooth the sharp corners where the straight connections meet the curves, moving only the given number of points on each side of a corner. Strength and times work as in Smooth Toolpath; radius is a multiple of the average thickness. Only polylines are smoothed. Used with bridges.</div></div>
 </div>
 
-<h2 id="example-files" class="ref-title">Example files</h2>
+<h2 id="example-files" class="ref-title">Example files<a class="headerlink" href="#example-files" title="Permanent link">&para;</a></h2>
 
 <ul>
 <li><code>3. Toolpath Operations → (5) Infill</code></li>
