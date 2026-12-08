@@ -64,6 +64,8 @@
   
     
     
+      
+    
     
     
     
@@ -92,7 +94,7 @@
               </button>
             
             
-  📢 2026-11-11: Ovenbird 2.4.2.1 is out with essential updates. Read the log <a href="/ovenbird/about/change-log/change-log.html#version-2421-2026-11-11">here</a>.
+  📢 2026-12-08: Component Reference now available <a href="/ovenbird/reference/index.html">here</a>.
 
           </div>
           
@@ -134,7 +136,43 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="red" data-md-color-accent="red"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="red" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="red" data-md-color-accent="red"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
     
@@ -224,6 +262,8 @@
           
   
   
+    
+  
   Getting started
 
         </a>
@@ -244,6 +284,8 @@
           
   
   
+    
+  
   Slicing
 
         </a>
@@ -263,6 +305,8 @@
         <a href="../../optimizations/layer-level-optimizations/layer-level-optimizations.html" class="md-tabs__link">
           
   
+  
+    
   
   Optimizations
 
@@ -286,6 +330,8 @@
           
   
   
+    
+  
   IO
 
         </a>
@@ -306,7 +352,31 @@
           
   
   
+    
+  
   Multi-material
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reference/index.html" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Components
 
         </a>
       </li>
@@ -325,6 +395,8 @@
         <a href="../../about/about-ovenbird/about-ovenbird.html" class="md-tabs__link">
           
   
+  
+    
   
   About
 
@@ -397,6 +469,18 @@
   
   
     
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -561,6 +645,16 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -701,6 +795,14 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -819,6 +921,20 @@
   
   
     
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1078,6 +1194,14 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -1195,6 +1319,26 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -1208,7 +1352,2652 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    Components
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Components
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Parameter
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            Parameter
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/parameter/continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/parameter/multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/parameter/overhang-distribution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overhang Distribution
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/parameter/toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Slice
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            Slice
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/example-files.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Example Files
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/orient-to-slice.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Orient To Slice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/print-bed.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Print Bed
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/co-slice.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Co-Slice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/slice.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Slice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/color-mixer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Color Mixer
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/continuous-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Continuous Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/multi-material-print-bed.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Multi-Material Print Bed
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/multi-material-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Multi-Material Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/nonstop-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Nonstop Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/bed-adhesion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Bed Adhesion
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/slice/multi-material-bed-adhesion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Multi-Material Bed Adhesion
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Analyze
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            Analyze
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/global-overhang.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Global Overhang
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/local-overhang.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Local Overhang
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/mesh-overhang.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mesh Overhang
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/overfill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overfill
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/toolpath-regions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Regions
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/analyze/toolpath-topology.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Topology
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_5" id="__nav_7_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Modify
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_5">
+            <span class="md-nav__icon md-icon"></span>
+            Modify
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/clean-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Clean Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/polyline-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Polyline Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/flip-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Flip Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/join-layers.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Join Layers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/join-toolpaths.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Join Toolpaths
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/split-depth.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Split Depth
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/split-layers.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Split Layers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/sub-layers.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Sub Layers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/toolpath-difference.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Difference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/toolpath-intersection.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Intersection
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/toolpath-union.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Union
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/infill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Infill
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/offset-region.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Offset Region
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/offset-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Offset Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/mirror-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mirror Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/move-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Move Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/orient-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Orient Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/recenter-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Recenter Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/rotate-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rotate Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/scale-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Scale Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/sub-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Sub Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/transform-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Transform Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/clean-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Clean Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/mirror-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mirror Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/move-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Move Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/orient-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Orient Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/polyline-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Polyline Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/rotate-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rotate Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/sub-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Sub Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/transform-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Transform Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/clean-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Clean Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/mirror-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mirror Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/move-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Move Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/orient-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Orient Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/polyline-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Polyline Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/recolor-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Recolor Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/rotate-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rotate Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/sub-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Sub Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/modify/transform-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Transform Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_6" id="__nav_7_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Optimize
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_6">
+            <span class="md-nav__icon md-icon"></span>
+            Optimize
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/mesh-compare.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Mesh Compare
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/overhang-optimization-on-mesh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overhang Optimization On Mesh
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/overhang-optimization-on-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overhang Optimization On Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/overfill-optimization.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overfill Optimization
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/smooth-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Smooth Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/merge-regions.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Merge Regions
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/simplify-region.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Simplify Region
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/align-seams.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Align Seams
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/reorder-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Reorder Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/move-multi-material-breakpoints.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Move Multi-Material Breakpoints
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/multi-material-advancement.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Multi-Material Advancement
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/reorder-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Reorder Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/optimize/simplify-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Simplify Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_7" id="__nav_7_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Visualize
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_7">
+            <span class="md-nav__icon md-icon"></span>
+            Visualize
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/visualize/inspect-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Inspect Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/visualize/toolpath-mesh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Mesh
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/visualize/visualize-continuous-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualize Continuous Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/visualize/visualize-multi-material-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualize Multi-Material Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/visualize/visualize-printing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualize Printing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_8" id="__nav_7_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    IO
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_8">
+            <span class="md-nav__icon md-icon"></span>
+            IO
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/toolpath-planes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Toolpath Planes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/unwrap-overhang-distribution.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unwrap Overhang Distribution
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/unwrap-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unwrap Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/wrap-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Wrap Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/gcode.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    GCode
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/gcode-continuous.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    GCode Continuous
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/gcode-multi-material.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    GCode Multi-Material
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/unwrap-continuous-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unwrap Continuous Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/unwrap-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unwrap Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/io/wrap-multi-material-toolpath.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Wrap Multi-Material Toolpath
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
             
   
   
@@ -1221,8 +4010,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             About
           </label>
@@ -1299,8 +4088,8 @@
 
 <h1 id="surface-toolpath-twins">Surface-toolpath twins<a class="headerlink" href="#surface-toolpath-twins" title="Permanent link">&para;</a></h1>
 <h2 id="toolpath-mesh">Toolpath mesh<a class="headerlink" href="#toolpath-mesh" title="Permanent link">&para;</a></h2>
-<p><img src="../../components/ToolpathMesh.png" class="cin"> <code>Toolpath Mesh</code> features a surface reconstruction algorithm that converts a <img src="../../components/Toolpath.png" class="cin"> <code>Toolpath</code> back to a manifold surface in the form of a mesh.
-This process is the inversion of <img src="../../components/Slice.png" class="cin"> <code>Slice</code> and produces a portable visualization of the printing scheme.
+<p><a class="clink" href="../../reference/visualize/toolpath-mesh.html"><img src="../../components/ToolpathMesh.png" class="cin"> <code>Toolpath Mesh</code></a> features a surface reconstruction algorithm that converts a <a class="clink" href="../../reference/parameter/toolpath.html"><img src="../../components/Toolpath.png" class="cin"> <code>Toolpath</code></a> back to a manifold surface in the form of a mesh.
+This process is the inversion of <a class="clink" href="../../reference/slice/slice.html"><img src="../../components/Slice.png" class="cin"> <code>Slice</code></a> and produces a portable visualization of the printing scheme.
 The Toolpath mesh is important 
 since once a toolpath is modified, the original input geometry no longer reflects truthfully the printing scheme. The reconstructed Toolpath mesh captures the change in the Toolpath level and is an efficient pipeline for visualization, communication, and alternative purposes.</p>
 <figure>
@@ -1326,7 +4115,7 @@ Second row: a porous panel, after Erwin Hauer (1) (2); a Diamond-TPMS-inspired c
 <p><code>7. IO and Visualization → (5) Toolpath Mesh for the Input Geometry</code> </p>
 </div>
 <h2 id="representing-the-extruded-volume">Representing the extruded volume<a class="headerlink" href="#representing-the-extruded-volume" title="Permanent link">&para;</a></h2>
-<p>An important application of <img src="../../components/ToolpathMesh.png" class="cin"> <code>Toolpath Mesh</code> is to create a mesh that represents the extruded volume. A Toolpath can be offsetted on both sides by <img src="../../components/OffsetToolpath.png" class="cin"> <code>Offset Toolpath</code> to 
+<p>An important application of <a class="clink" href="../../reference/visualize/toolpath-mesh.html"><img src="../../components/ToolpathMesh.png" class="cin"> <code>Toolpath Mesh</code></a> is to create a mesh that represents the extruded volume. A Toolpath can be offsetted on both sides by <a class="clink" href="../../reference/modify/offset-toolpath.html"><img src="../../components/OffsetToolpath.png" class="cin"> <code>Offset Toolpath</code></a> to 
 form a "pseudo-Toolpath" whose region represented the extruded volume (see <a href="../../slicing/toolpath-operations/toolpath-operations.html#offsetting-toolpaths">Offsetting Toolpaths</a>). The Toolpath mesh of this "pseudo-Toolpath" is a <strong>closed, maniford mesh</strong> representing the extruded volume. It is a compact mesh for <strong>finite-element analysis</strong> (FEA). Since it is reconstructed from the Toolpath, the FEA will reflect all modified details of the Toolpath.</p>
 <figure>
 <p><img alt="" src="8.%20Extruded%20Volume%20Toolpath%20Mesh.gif" /></p>
@@ -1533,7 +4322,7 @@ One can plug and play different form-finding results, assess and optimize their 
     
     
       
-      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.top", "toc.follow", "toc.integrate", "content.code.copy", "content.tooltips", "navigation.footer", "content.tabs.link", "announce.dismiss"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.indexes", "navigation.top", "toc.follow", "toc.integrate", "content.code.copy", "content.tooltips", "navigation.footer", "content.tabs.link", "announce.dismiss"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.50899def.min.js"></script>

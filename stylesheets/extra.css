@@ -184,6 +184,13 @@
     max-height: 70px !important;
   }
 
+  /* dark mode: white background for the logos, as some are dark on transparent */
+  [data-md-color-scheme="slate"] .grid-long-logos .card img {
+    background-color: #fff;
+    padding: 6px;
+    border-radius: 4px;
+  }
+
   /* BibTeX copy toast */
   .bibtex-toast {
     position: fixed;
@@ -224,4 +231,167 @@
   /* No hover tooltips on header icons (content.tooltips adds them) */
   .md-header .md-tooltip {
     display: none !important;
+  }
+
+
+/* links to the component reference */
+  .md-typeset a.clink code {
+    color: inherit;
+  }
+
+  .md-typeset a.clink:hover code {
+    color: var(--md-accent-fg-color);
+  }
+
+/* component reference, styled after McNeel.Owl / the RhinoCommon API site */
+  .md-typeset .ref-path {
+    font-size: 0.65rem;
+    color: var(--md-default-fg-color--light);
+    margin-bottom: 0.6rem;
+  }
+
+  .md-typeset h1 .ref-icon {
+    height: 1.4em;
+    vertical-align: -0.35em;
+    margin-right: 0.15em;
+  }
+
+  .md-typeset .ref-path + h1 {
+    color: var(--md-default-fg-color);
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+
+  .md-typeset .ref-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.6rem;
+    font-size: 0.7rem;
+    color: var(--md-default-fg-color--light);
+  }
+
+  .md-typeset h2.ref-title {
+    scroll-margin-top: 5rem;
+  }
+
+  /* section titles of a component page: small red capitals */
+  .md-typeset .ref-description ~ h2.ref-title {
+    color: var(--md-primary-fg-color);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 1.6rem 0 0.6rem;
+  }
+
+  .md-typeset .ref-card {
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.4rem;
+    margin: 0.8rem 0;
+    font-size: 0.7rem;
+    overflow: hidden;
+  }
+
+  .md-typeset .ref-row {
+    display: grid;
+    grid-template-columns: 11rem 8rem minmax(0, 1fr);
+    gap: 0.2rem 0.8rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .md-typeset .ref-menu .ref-row {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+
+  .md-typeset .ref-row + .ref-row {
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+  }
+
+  .md-typeset .ref-name {
+    font-weight: 700;
+  }
+
+  .md-typeset .ref-nick {
+    font-weight: 400;
+    color: var(--md-default-fg-color--light);
+  }
+
+  .md-typeset .ref-type {
+    font-family: var(--md-code-font-family);
+    font-size: 0.65rem;
+    line-height: 1.7;
+  }
+
+  .md-typeset .ref-access,
+  .md-typeset .ref-default {
+    color: var(--md-default-fg-color--light);
+  }
+
+  .md-typeset .ref-tag {
+    display: inline-block;
+    margin-left: 0.3rem;
+    padding: 0 0.35rem;
+    border-radius: 0.2rem;
+    font-size: 0.55rem;
+    line-height: 1.6;
+    font-weight: 700;
+    color: var(--md-primary-fg-color);
+    background-color: rgba(var(--primary-r), var(--primary-g), var(--primary-b), 0.1);
+  }
+
+  .md-typeset .ref-text p {
+    margin: 0 0 0.2rem;
+  }
+
+  .md-typeset .ref-text ul {
+    margin: 0 0 0.2rem;
+  }
+
+  /* overview: cards of a fixed width, three per row on a full-width page; one grid per toolbar section */
+  .md-typeset .ref-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(0, min(100%, 15.2rem)));
+    gap: 0.5rem;
+    margin: 0 0 1.2rem;
+  }
+
+  .md-typeset .ref-grid a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.2rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: var(--md-default-fg-color);
+  }
+
+  .md-typeset .ref-grid a:hover {
+    border-color: var(--md-primary-fg-color);
+    color: var(--md-primary-fg-color);
+  }
+
+  .md-typeset .ref-grid img {
+    flex: none;
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+
+  @media (max-width: 44.9em) {
+    .md-typeset .ref-card .ref-row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+/* dark mode: rounded grey background for the component icons, as their outlines are black */
+  [data-md-color-scheme="slate"] .md-typeset :is(img.cin, img.si, img.ref-icon, .ref-grid img) {
+    --icon-bg: #b4b7bf;
+    background-color: var(--icon-bg);
+    border-radius: 0.15em;
+    /* extends the background without moving the text */
+    box-shadow: 0 0 0 0.1em var(--icon-bg);
+  }
+
+  [data-md-color-scheme="slate"] .md-typeset img.si {
+    margin-right: 0.25em;
   }

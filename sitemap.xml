@@ -2,98 +2,458 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/index.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/about/about-ovenbird/about-ovenbird.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/about/change-log/change-log.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/getting-started/checklist/checklist.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/getting-started/first-example/first-example.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/getting-started/installation/installation.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/getting-started/the-toolpath/the-toolpath.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/getting-started/tips/tips.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/from-to-curves/from-to-curves.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/scaled-fabrication-models/scaled-fabrication-models.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/surface-toolpath-twins/surface-toolpath-twins.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/to-g-codes/to-g-codes.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/to-robots/to-robots.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/io/visualization/visualization.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/multi-material/gradient-printing/gradient-printing.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/multi-material/mixing-materials/mixing-materials.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/multi-material/multi-material-overview/multi-material-overview.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/optimizations/buildability-analysis/buildability-analysis.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/optimizations/buildability-optimizations/buildability-optimizations.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/optimizations/layer-level-optimizations/layer-level-optimizations.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/index.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/global-overhang.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/local-overhang.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/mesh-overhang.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/overfill.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/toolpath-regions.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/analyze/toolpath-topology.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/gcode-continuous.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/gcode-multi-material.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/gcode.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/toolpath-planes.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/unwrap-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/unwrap-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/unwrap-overhang-distribution.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/unwrap-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/wrap-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/io/wrap-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/clean-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/clean-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/clean-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/flip-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/infill.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/join-layers.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/join-toolpaths.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/mirror-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/mirror-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/mirror-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/move-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/move-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/move-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/offset-region.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/offset-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/orient-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/orient-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/orient-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/polyline-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/polyline-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/polyline-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/recenter-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/recolor-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/rotate-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/rotate-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/rotate-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/scale-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/split-depth.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/split-layers.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/sub-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/sub-layers.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/sub-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/sub-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/toolpath-difference.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/toolpath-intersection.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/toolpath-union.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/transform-continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/transform-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/modify/transform-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/align-seams.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/merge-regions.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/mesh-compare.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/move-multi-material-breakpoints.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/multi-material-advancement.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/overfill-optimization.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/overhang-optimization-on-mesh.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/overhang-optimization-on-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/reorder-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/reorder-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/simplify-multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/simplify-region.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/optimize/smooth-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/parameter/continuous-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/parameter/multi-material-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/parameter/overhang-distribution.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/parameter/toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/bed-adhesion.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/co-slice.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/color-mixer.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/continuous-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/example-files.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/multi-material-bed-adhesion.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/multi-material-print-bed.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/multi-material-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/nonstop-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/orient-to-slice.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/print-bed.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/slice/slice.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/visualize/inspect-toolpath.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/visualize/toolpath-mesh.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/visualize/visualize-continuous-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/visualize/visualize-multi-material-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://yefan-zhi.github.io/ovenbird/reference/visualize/visualize-printing.html</loc>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/slicing/continuous-printing/continuous-printing.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/slicing/quick-methods/quick-methods.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/slicing/slicing-options/slicing-options.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
     <url>
          <loc>https://yefan-zhi.github.io/ovenbird/slicing/toolpath-operations/toolpath-operations.html</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-08</lastmod>
     </url>
 </urlset>
