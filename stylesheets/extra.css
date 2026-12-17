@@ -346,35 +346,221 @@
     margin: 0 0 0.2rem;
   }
 
-  /* overview: cards of a fixed width, three per row on a full-width page; one grid per toolbar section */
-  .md-typeset .ref-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(0, min(100%, 15.2rem)));
-    gap: 0.5rem;
-    margin: 0 0 1.2rem;
+  /* overview toolbar: one panel per tab, like the Grasshopper toolbar, wrapping onto more rows within the page
+     width; the panels of a row are aligned at the top */
+  .md-typeset .ref-overview {
+    margin: 1.2rem 0 2rem;
   }
 
-  .md-typeset .ref-grid a {
+  .md-typeset .ref-toolbar {
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 0.6rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.6rem 0.25rem;
+  }
+
+  /* zoom out / in, unfold all / fold all */
+  .md-typeset .ref-controls {
+    display: flex;
+    gap: 0.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .md-typeset .ref-controls button {
+    width: 1.4rem;
+    height: 1.4rem;
     border: 1px solid var(--md-default-fg-color--lightest);
     border-radius: 0.2rem;
-    font-size: 0.75rem;
-    line-height: 1.3;
-    color: var(--md-default-fg-color);
+    color: var(--md-default-fg-color--light);
+    cursor: pointer;
   }
 
-  .md-typeset .ref-grid a:hover {
+  .md-typeset .ref-controls svg {
+    display: block;
+    width: 0.9rem;
+    height: 0.9rem;
+    margin: auto;
+    fill: currentColor;
+  }
+
+  .md-typeset .ref-controls button:hover {
     border-color: var(--md-primary-fg-color);
     color: var(--md-primary-fg-color);
   }
 
-  .md-typeset .ref-grid img {
+  .md-typeset .ref-controls button[hidden] {
+    display: none;
+  }
+
+  .md-typeset .ref-controls button:disabled {
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  /* a tab: its panel, and under it its list when unfolded. The column is as wide as the wider of the two:
+     the panel keeps the width of its icons, the list starts at its left and may be wider. */
+  .md-typeset .ref-tab {
+    --tab-bg: linear-gradient(#f5f5f5, #e3e3e3);
+    --tab-border: #b5b5b5;
+    --tab-line: #c6c6c6;
+    --tab-text: rgba(0, 0, 0, 0.87);
+    --tab-hover: #c6d2de;
+    display: grid;
+    grid-template-columns: max-content;
+    align-items: start;
+    row-gap: 0.25rem;
+    scroll-margin: 5rem 1rem;
+  }
+
+  /* a panel as in Grasshopper: light grey, with the tab name on a black bar at the bottom */
+  .md-typeset .ref-panel {
+    justify-self: start;
+    border: 1px solid var(--tab-border);
+    border-radius: 0.25rem;
+    overflow: hidden;
+    background: var(--tab-bg);
+  }
+
+  .md-typeset .ref-zones {
+    display: flex;
+    padding: 0.2rem 0.1rem;
+  }
+
+  /* one section: two rows, filled from top to bottom, then left to right */
+  .md-typeset .ref-zone {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(2, auto);
+    align-content: start;
+    gap: 0.1rem;
+    padding: 0 0.2rem;
+  }
+
+  /* vertical line between sections */
+  .md-typeset .ref-zone + .ref-zone {
+    border-left: 1px solid var(--tab-line);
+  }
+
+  .md-typeset .ref-zone a {
+    display: block;
+    padding: 0.15rem;
+    border-radius: 0.2rem;
+    line-height: 0;
+  }
+
+  /* hover: a blue grey background, on the icons and on the rows of the lists */
+  .md-typeset .ref-zone a:hover,
+  .md-typeset .ref-drop-zone a:hover {
+    background-color: var(--tab-hover);
+  }
+
+  .md-typeset .ref-zone img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  /* the tab name; it opens and closes the list */
+  .md-typeset .ref-label {
+    display: block;
+    width: 0;
+    min-width: 100%;
+    padding: 0.1rem 0.15rem;
+    background: linear-gradient(#4d4d4d, #1c1c1c);
+    font: inherit;
+    font-size: 0.6rem;
+    line-height: 1.5;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  /* the list of a tab: a separate panel under it, one or two columns (set by the script) filled row by row */
+  .md-typeset .ref-drop {
+    padding: 0.3rem 0.6rem;
+    border: 1px solid var(--tab-border);
+    border-radius: 0.25rem;
+    background: var(--tab-bg);
+    font-size: 0.65rem;
+  }
+
+  .md-typeset .ref-drop[hidden] {
+    display: none;
+  }
+
+  .md-typeset .ref-drop-zone {
+    display: grid;
+    grid-template-columns: repeat(var(--cols, 1), minmax(max-content, 1fr));
+    column-gap: 1rem;
+    padding: 0.3rem 0;
+  }
+
+  /* horizontal line between sections, inside the padding, so it does not reach the edges */
+  .md-typeset .ref-drop-zone + .ref-drop-zone {
+    border-top: 1px solid var(--tab-line);
+  }
+
+  .md-typeset .ref-drop-zone a {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    height: 1.5rem;
+    /* room around the hover background, without moving the rows */
+    margin: 0 -0.3rem;
+    padding: 0 0.3rem;
+    border-radius: 0.2rem;
+    white-space: nowrap;
+    color: var(--tab-text);
+  }
+
+  .md-typeset .ref-drop-zone img {
     flex: none;
     width: 1.2rem;
     height: 1.2rem;
+  }
+
+  /* diagram of the overview: a picture with a link over each component icon (positions in % of the picture) */
+  /* at most the width of the content on a page with the left sidebar */
+  .md-typeset .ref-diagram {
+    position: relative;
+    max-width: 46.9rem;
+    margin: 1rem auto 2rem;
+  }
+
+  .md-typeset .ref-diagram img {
+    display: block;
+    width: 100%;
+  }
+
+  .md-typeset .ref-diagram a {
+    position: absolute;
+    border-radius: 0.15rem;
+  }
+
+  /* the blue grey of the toolbar hover, multiplied so that the icon stays visible */
+  .md-typeset .ref-diagram a:hover {
+    background-color: #c6d2de;
+    mix-blend-mode: multiply;
+  }
+
+  /* tooltip of the overview, outside the zoomed toolbar */
+  .ref-tip {
+    position: absolute;
+    z-index: 10;
+    max-width: 20rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.2rem;
+    background-color: var(--md-default-bg-color);
+    box-shadow: var(--md-shadow-z2);
+    font-size: 0.65rem;
+    line-height: 1.5;
+    color: var(--md-default-fg-color);
+    pointer-events: none;
+  }
+
+  .ref-tip[hidden] {
+    display: none;
   }
 
   @media (max-width: 44.9em) {
@@ -384,7 +570,7 @@
   }
 
 /* dark mode: rounded grey background for the component icons, as their outlines are black */
-  [data-md-color-scheme="slate"] .md-typeset :is(img.cin, img.si, img.ref-icon, .ref-grid img) {
+  [data-md-color-scheme="slate"] .md-typeset :is(img.cin, img.si, img.ref-icon) {
     --icon-bg: #b4b7bf;
     background-color: var(--icon-bg);
     border-radius: 0.15em;
@@ -394,4 +580,12 @@
 
   [data-md-color-scheme="slate"] .md-typeset img.si {
     margin-right: 0.25em;
+  }
+
+/* dark mode: the toolbar panels take the grey of the icon backgrounds as a whole, instead of one per icon */
+  [data-md-color-scheme="slate"] .md-typeset .ref-tab {
+    --tab-bg: #b4b7bf;
+    --tab-border: #b4b7bf;
+    --tab-line: rgba(0, 0, 0, 0.2);
+    --tab-hover: #9eacbc;
   }
